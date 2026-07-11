@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Church Health System - Church of Christ, Agogo</title>
+    
+    <!-- REPLACE THIS URL WITH YOUR ACTUAL APPS SCRIPT URL -->
+    <meta http-equiv="refresh" content="2; url=https://script.google.com/macros/s/AKfycby551rbIt4ewIMZimKRklPe_-JgQpsnChFObYqLumfoVnbH1bn6XY7Kpk6GOjYy_fDCZg/exec">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            animation: fadeIn 1.2s ease-in;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: fadeIn 1.4s ease-in;
+        }
+
+        .spinner {
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            border-top: 5px solid #4CAF50;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+            margin: 30px auto;
+        }
+
+        .message {
+            font-size: 16px;
+            margin: 20px 0;
+            animation: fadeIn 1.6s ease-in;
+        }
+
+        .link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            animation: fadeIn 1.8s ease-in;
+        }
+
+        .link:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            opacity: 0.8;
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            .logo {
+                font-size: 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">✟</div>
+        <h1>Church of Christ, Agogo</h1>
+        <h2>Health Monitoring System</h2>
+        
+        <div class="spinner"></div>
+        
+        <p class="message">Redirecting to Health System...</p>
+        <p style="font-size: 14px; opacity: 0.8;">Please wait a moment</p>
+        
+        <!-- REPLACE THE URL BELOW AS WELL -->
+        <a href="https://script.google.com/macros/s/AKfycby551rbIt4ewIMZimKRklPe_-JgQpsnChFObYqLumfoVnbH1bn6XY7Kpk6GOjYy_fDCZg/exec/exec" class="link">
+            Click Here if Not Redirected
+        </a>
+        
+        <div class="footer">
+            <p>P. O. Box 54, Agogo Asante Akyem</p>
+            <p style="margin-top: 5px;">© 2026 Church Health Monitoring System</p>
+        </div>
+    </div>
+
+    <script>
+        // Alternative redirect method
+        setTimeout(function() {
+            // REPLACE THIS URL TOO
+            window.location.href = "https://script.google.com/macros/s/AKfycby551rbIt4ewIMZimKRklPe_-JgQpsnChFObYqLumfoVnbH1bn6XY7Kpk6GOjYy_fDCZg/exec";
+        }, 2000);
+    </script>
+</body>
+</html>
